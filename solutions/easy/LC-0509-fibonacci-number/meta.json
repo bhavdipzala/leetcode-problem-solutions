@@ -1,0 +1,18 @@
+{
+  "submissionId": "2200798899",
+  "problemNumber": 509,
+  "title": "Fibonacci Number",
+  "titleSlug": "fibonacci-number",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Recursion",
+    "Memoization"
+  ],
+  "url": "https://leetcode.com/problems/fibonacci-number/",
+  "language": "java",
+  "javaFileName": "fibonacci-number.java",
+  "firstSyncedAt": "2026-11-21T19:29:12.465Z",
+  "lastSyncedAt": "2026-11-21T19:29:12.465Z"
+}
