@@ -1,0 +1,17 @@
+{
+  "submissionId": "2201563558",
+  "problemNumber": 412,
+  "title": "Fizz Buzz",
+  "titleSlug": "fizz-buzz",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/fizz-buzz/",
+  "language": "java",
+  "javaFileName": "fizz-buzz.java",
+  "firstSyncedAt": "2026-11-22T23:59:26.971Z",
+  "lastSyncedAt": "2026-11-22T23:59:26.971Z"
+}
