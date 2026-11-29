@@ -1,0 +1,17 @@
+{
+  "submissionId": "2205518206",
+  "problemNumber": 189,
+  "title": "Rotate Array",
+  "titleSlug": "rotate-array",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Math",
+    "Two Pointers"
+  ],
+  "url": "https://leetcode.com/problems/rotate-array/",
+  "language": "java",
+  "javaFileName": "rotate-array.java",
+  "firstSyncedAt": "2026-11-29T03:23:43.397Z",
+  "lastSyncedAt": "2026-11-29T03:23:43.397Z"
+}

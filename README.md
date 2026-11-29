@@ -1,7 +1,7 @@
 # LeetCode Problem Solutions
 
 <!-- AUTO-GENERATED:START:BADGES -->
-![Language](https://img.shields.io/badge/Language-Java-orange) ![Solved](https://img.shields.io/badge/Solved-6-blue) ![License](https://img.shields.io/badge/License-MIT-green)
+![Language](https://img.shields.io/badge/Language-Java-orange) ![Solved](https://img.shields.io/badge/Solved-7-blue) ![License](https://img.shields.io/badge/License-MIT-green)
 <!-- AUTO-GENERATED:END:BADGES -->
 
 A running collection of my LeetCode problem solutions in Java, with short notes on my approach and time/space complexity for each.<br>
@@ -15,10 +15,10 @@ _Problems solved so far, with a breakdown by difficulty._
 
 | Difficulty | Solved | Share |
 |------------|-------:|-------|
-| Easy | 5 | █████████████████ |
-| Medium | 1 | ███ |
+| Easy | 5 | ██████████████ |
+| Medium | 2 | ██████ |
 | Hard | 0 |  |
-| **Total** | **6** | |
+| **Total** | **7** | |
 <!-- AUTO-GENERATED:END:PROGRESS -->
 
 ## LeetCode Problems
@@ -40,7 +40,8 @@ _Problems solved, ordered by date solved within each difficulty, most recent fir
 
 |   | Problem | Solution | Topics |
 |--:|---------|----------|--------|
-| 1 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [View](./solutions/medium/LC-0007-reverse-integer/) | Math |
+| 1 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | [View](./solutions/medium/LC-0189-rotate-array/) | Array, Math, Two Pointers |
+| 2 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [View](./solutions/medium/LC-0007-reverse-integer/) | Math |
 
 ### Hard
 
@@ -57,19 +58,19 @@ _Problems solved per topic. A problem can have multiple topics, so the counts ov
 
 | Topic | Problems |
 |-------|--------:|
-| Math | 5 |
-| Array | 1 |
+| Math | 6 |
+| Array | 2 |
+| Two Pointers | 2 |
 | Dynamic Programming | 1 |
-| Memoization | 1 |
 
 </td><td valign="top">
 
 | Topic | Problems |
 |-------|--------:|
+| Memoization | 1 |
 | Recursion | 1 |
 | Simulation | 1 |
 | String | 1 |
-| Two Pointers | 1 |
 
 </td></tr></table>
 <!-- AUTO-GENERATED:END:TOPICS -->
