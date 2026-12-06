@@ -1,0 +1,16 @@
+{
+  "submissionId": "2210402280",
+  "problemNumber": 283,
+  "title": "Move Zeroes",
+  "titleSlug": "move-zeroes",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Two Pointers"
+  ],
+  "url": "https://leetcode.com/problems/move-zeroes/",
+  "language": "java",
+  "javaFileName": "move-zeroes.java",
+  "firstSyncedAt": "2026-12-06T02:13:37.889Z",
+  "lastSyncedAt": "2026-12-06T02:13:37.889Z"
+}
