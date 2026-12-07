@@ -1,0 +1,20 @@
+{
+  "submissionId": "2211873395",
+  "problemNumber": 268,
+  "title": "Missing Number",
+  "titleSlug": "missing-number",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Sorting"
+  ],
+  "url": "https://leetcode.com/problems/missing-number/",
+  "language": "java",
+  "javaFileName": "missing-number.java",
+  "firstSyncedAt": "2026-12-07T23:52:40.017Z",
+  "lastSyncedAt": "2026-12-07T23:52:40.017Z"
+}

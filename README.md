@@ -1,7 +1,7 @@
 # LeetCode Problem Solutions
 
 <!-- AUTO-GENERATED:START:BADGES -->
-![Language](https://img.shields.io/badge/Language-Java-orange) ![Solved](https://img.shields.io/badge/Solved-8-blue) ![License](https://img.shields.io/badge/License-MIT-green)
+![Language](https://img.shields.io/badge/Language-Java-orange) ![Solved](https://img.shields.io/badge/Solved-9-blue) ![License](https://img.shields.io/badge/License-MIT-green)
 <!-- AUTO-GENERATED:END:BADGES -->
 
 A running collection of my LeetCode problem solutions in Java, with short notes on my approach and time/space complexity for each.<br>
@@ -15,10 +15,10 @@ _Problems solved so far, with a breakdown by difficulty._
 
 | Difficulty | Solved | Share |
 |------------|-------:|-------|
-| Easy | 6 | ███████████████ |
-| Medium | 2 | █████ |
+| Easy | 7 | ████████████████ |
+| Medium | 2 | ████ |
 | Hard | 0 |  |
-| **Total** | **8** | |
+| **Total** | **9** | |
 <!-- AUTO-GENERATED:END:PROGRESS -->
 
 ## LeetCode Problems
@@ -30,12 +30,13 @@ _Problems solved, ordered by date solved within each difficulty, most recent fir
 
 |   | Problem | Solution | Topics |
 |--:|---------|----------|--------|
-| 1 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [View](./solutions/easy/LC-0283-move-zeroes/) | Array, Two Pointers |
-| 2 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [View](./solutions/easy/LC-0026-remove-duplicates-from-sorted-array/) | Array, Two Pointers |
-| 3 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | [View](./solutions/easy/LC-0412-fizz-buzz/) | Math, String, Simulation |
-| 4 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | [View](./solutions/easy/LC-0509-fibonacci-number/) | Math, Dynamic Programming, Recursion, Memoization |
-| 5 | [507. Perfect Number](https://leetcode.com/problems/perfect-number/) | [View](./solutions/easy/LC-0507-perfect-number/) | Math |
-| 6 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [View](./solutions/easy/LC-0009-palindrome-number/) | Math |
+| 1 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | [View](./solutions/easy/LC-0268-missing-number/) | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting |
+| 2 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [View](./solutions/easy/LC-0283-move-zeroes/) | Array, Two Pointers |
+| 3 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [View](./solutions/easy/LC-0026-remove-duplicates-from-sorted-array/) | Array, Two Pointers |
+| 4 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | [View](./solutions/easy/LC-0412-fizz-buzz/) | Math, String, Simulation |
+| 5 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | [View](./solutions/easy/LC-0509-fibonacci-number/) | Math, Dynamic Programming, Recursion, Memoization |
+| 6 | [507. Perfect Number](https://leetcode.com/problems/perfect-number/) | [View](./solutions/easy/LC-0507-perfect-number/) | Math |
+| 7 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [View](./solutions/easy/LC-0009-palindrome-number/) | Math |
 
 ### Medium
 
@@ -59,18 +60,22 @@ _Problems solved per topic. A problem can have multiple topics, so the counts ov
 
 | Topic | Problems |
 |-------|--------:|
-| Math | 6 |
-| Array | 3 |
+| Math | 7 |
+| Array | 4 |
 | Two Pointers | 3 |
+| Binary Search | 1 |
+| Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
 
 </td><td valign="top">
 
 | Topic | Problems |
 |-------|--------:|
+| Hash Table | 1 |
 | Memoization | 1 |
 | Recursion | 1 |
 | Simulation | 1 |
+| Sorting | 1 |
 | String | 1 |
 
 </td></tr></table>
