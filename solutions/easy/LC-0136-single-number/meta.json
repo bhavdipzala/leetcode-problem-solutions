@@ -1,0 +1,16 @@
+{
+  "submissionId": "2212715806",
+  "problemNumber": 136,
+  "title": "Single Number",
+  "titleSlug": "single-number",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Bit Manipulation"
+  ],
+  "url": "https://leetcode.com/problems/single-number/",
+  "language": "java",
+  "javaFileName": "single-number.java",
+  "firstSyncedAt": "2026-12-08T23:28:58.576Z",
+  "lastSyncedAt": "2026-12-08T23:28:58.576Z"
+}
