@@ -1,0 +1,15 @@
+{
+  "submissionId": "2211894674",
+  "problemNumber": 485,
+  "title": "Max Consecutive Ones",
+  "titleSlug": "max-consecutive-ones",
+  "difficulty": "Easy",
+  "topics": [
+    "Array"
+  ],
+  "url": "https://leetcode.com/problems/max-consecutive-ones/",
+  "language": "java",
+  "javaFileName": "max-consecutive-ones.java",
+  "firstSyncedAt": "2026-12-08T01:23:38.646Z",
+  "lastSyncedAt": "2026-12-08T01:23:38.646Z"
+}
