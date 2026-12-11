@@ -1,0 +1,20 @@
+{
+  "submissionId": "2214335667",
+  "problemNumber": 169,
+  "title": "Majority Element",
+  "titleSlug": "majority-element",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Counting",
+    "Boyer–Moore Majority Vote Algorithm"
+  ],
+  "url": "https://leetcode.com/problems/majority-element/",
+  "language": "java",
+  "javaFileName": "majority-element.java",
+  "firstSyncedAt": "2026-12-11T02:03:32.913Z",
+  "lastSyncedAt": "2026-12-11T02:03:32.913Z"
+}
