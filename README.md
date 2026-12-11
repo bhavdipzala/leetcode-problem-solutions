@@ -1,7 +1,7 @@
 # LeetCode Problem Solutions
 
 <!-- AUTO-GENERATED:START:BADGES -->
-![Language](https://img.shields.io/badge/Language-Java-orange) ![Solved](https://img.shields.io/badge/Solved-12-blue) ![License](https://img.shields.io/badge/License-MIT-green)
+![Language](https://img.shields.io/badge/Language-Java-orange) ![Solved](https://img.shields.io/badge/Solved-13-blue) ![License](https://img.shields.io/badge/License-MIT-green)
 <!-- AUTO-GENERATED:END:BADGES -->
 
 A running collection of my LeetCode problem solutions in Java, with short notes on my approach and time/space complexity for each.<br>
@@ -15,10 +15,10 @@ _Problems solved so far, with a breakdown by difficulty._
 
 | Difficulty | Solved | Share |
 |------------|-------:|-------|
-| Easy | 10 | █████████████████ |
-| Medium | 2 | ███ |
+| Easy | 10 | ███████████████ |
+| Medium | 3 | █████ |
 | Hard | 0 |  |
-| **Total** | **12** | |
+| **Total** | **13** | |
 <!-- AUTO-GENERATED:END:PROGRESS -->
 
 ## LeetCode Problems
@@ -45,8 +45,9 @@ _Problems solved, ordered by date solved within each difficulty, most recent fir
 
 |   | Problem | Solution | Topics |
 |--:|---------|----------|--------|
-| 1 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | [View](./solutions/medium/LC-0189-rotate-array/) | Array, Math, Two Pointers |
-| 2 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [View](./solutions/medium/LC-0007-reverse-integer/) | Math |
+| 1 | [2149. Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | [View](./solutions/medium/LC-2149-rearrange-array-elements-by-sign/) | Array, Two Pointers, Simulation |
+| 2 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | [View](./solutions/medium/LC-0189-rotate-array/) | Array, Math, Two Pointers |
+| 3 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [View](./solutions/medium/LC-0007-reverse-integer/) | Math |
 
 ### Hard
 
@@ -63,25 +64,25 @@ _Problems solved per topic. A problem can have multiple topics, so the counts ov
 
 | Topic | Problems |
 |-------|--------:|
-| Array | 7 |
+| Array | 8 |
 | Math | 7 |
-| Two Pointers | 3 |
+| Two Pointers | 4 |
 | Bit Manipulation | 2 |
 | Hash Table | 2 |
+| Simulation | 2 |
 | Sorting | 2 |
 | Binary Search | 1 |
-| Boyer–Moore Majority Vote Algorithm | 1 |
 
 </td><td valign="top">
 
 | Topic | Problems |
 |-------|--------:|
+| Boyer–Moore Majority Vote Algorithm | 1 |
 | Counting | 1 |
 | Divide and Conquer | 1 |
 | Dynamic Programming | 1 |
 | Memoization | 1 |
 | Recursion | 1 |
-| Simulation | 1 |
 | String | 1 |
 
 </td></tr></table>

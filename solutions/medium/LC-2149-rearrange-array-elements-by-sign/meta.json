@@ -1,0 +1,17 @@
+{
+  "submissionId": "2214987027",
+  "problemNumber": 2149,
+  "title": "Rearrange Array Elements by Sign",
+  "titleSlug": "rearrange-array-elements-by-sign",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Two Pointers",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+  "language": "java",
+  "javaFileName": "rearrange-array-elements-by-sign.java",
+  "firstSyncedAt": "2026-12-11T19:19:00.492Z",
+  "lastSyncedAt": "2026-12-11T19:19:00.492Z"
+}
